@@ -1,4 +1,10 @@
+![AI Banner](banner.png)
+
+---
 # 👋 Hi, I'm Aditya Shrivastava
+
+
+---
 
 <h3 align="center">Aspiring AI/ML Developer | Engineering Student | Python Programmer</h3>
 
