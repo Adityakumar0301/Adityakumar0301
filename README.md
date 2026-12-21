@@ -1,7 +1,7 @@
 ![AI Banner](banner.png)
 
 ---
-# 👋 Hi, I'm Aditya Shrivastava
+# 👋 Hi, I'm Aditya Srivastava
 
 
 ---
